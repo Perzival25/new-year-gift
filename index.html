@@ -848,16 +848,14 @@
             createSparkles();
             loadConfigFromURL();
         };
-        // Surprise meme reactions on gift buttons
-        const memeSounds = [new Audio('ayyoo.mp3'), new Audio('dhamu.mp3')];
-        memeSounds.forEach(a => { a.preload = 'auto'; a.volume = 0.8; });
-        let memeSoundIndex = 0;
-        document.querySelector('main').addEventListener('click', e => {
-            if (!e.target.closest('button') || isMuted) return;
-            memeSounds.forEach(a => { a.pause(); a.currentTime = 0; });
-            memeSounds[memeSoundIndex++ % memeSounds.length].play().catch(() => {});
-        });
-        document.getElementById('mute-btn').addEventListener('click', () => { if (isMuted) memeSounds.forEach(a => a.pause()); });
+    // Background Malayalam meme voices begin after the visitor opens the gift.
+    const memeSounds = ['ayyoo.mp3', 'sureshgopi-hyping.mp3', 'dhamu.mp3', 'dipoli.mp3'].map(src => new Audio(src));
+    let memeSoundIndex = 0, memeStarted = false, memeTimer;
+    function playMeme() { if (isMuted || !memeStarted) return; clearTimeout(memeTimer); memeSounds.forEach(a => { a.pause(); a.currentTime = 0; }); memeSounds[memeSoundIndex++ % memeSounds.length].play().catch(() => {}); }
+    memeSounds.forEach(a => { a.preload = 'auto'; a.volume = 0.95; a.addEventListener('ended', () => { if (memeStarted && !isMuted) memeTimer = setTimeout(playMeme, 6000); }); });
+    document.querySelector('main').addEventListener('click', e => { if (!e.target.closest('button') || isMuted) return; memeStarted = true; playMeme(); });
+    document.getElementById('mute-btn').addEventListener('click', () => { clearTimeout(memeTimer); if (isMuted) memeSounds.forEach(a => a.pause()); else if (memeStarted) playMeme(); });
+    window.addEventListener('blur', () => { setTimeout(() => { if (document.activeElement && document.activeElement.tagName === 'IFRAME') { clearTimeout(memeTimer); memeSounds.forEach(a => a.pause()); memeStarted = false; } }, 0); });
     </script>
 </body>
 </html>
