@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>A New Year question ✨</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -180,6 +180,17 @@
 .screen-active .festive-card{animation:holoEnter .8s cubic-bezier(.2,.8,.2,1) both;transition:border-color .4s,box-shadow .4s}
 .festive-card:hover{border-color:#5eead4;box-shadow:0 25px 60px #000b,0 0 40px #2dd4bf55}
 @media (prefers-reduced-motion:reduce){body::before,.screen-active .festive-card{animation:none}}
+@media (max-width:480px) {
+body {min-height:100svh;padding:12px;}
+main {margin:64px 0 24px !important;padding:20px !important;}
+main button,#customize-modal button {min-height:44px;}
+#mute-btn,#open-customize-btn {width:44px;height:44px;}
+main .text-xs,#customize-modal .text-xs {font-size:14px;line-height:1.4;}
+main [class~="text-[10px]"],main [class~="text-[11px]"] {font-size:12px;line-height:1.35;}
+#customize-modal>div {max-height:calc(100dvh - 24px);overflow-y:auto;}
+#customize-modal input {font-size:16px;}
+main iframe {max-width:100%;}
+}
 </style>
 </head>
 <body class="flex items-center justify-center p-4 relative select-none">
