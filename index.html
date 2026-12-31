@@ -173,7 +173,14 @@
             color: #e11d48;
             box-shadow: inset 0 0 0 1px rgba(225, 29, 72, 0.4);
         }
-    </style>
+    /* Futuristic lighting and transitions */
+    body::before { content:""; position:fixed; inset:0; z-index:0; pointer-events:none; background:radial-gradient(circle at 20% 20%,#2dd4bf33,transparent 40%),radial-gradient(circle at 80% 70%,#d946ef33,transparent 40%),linear-gradient(#2dd4bf0b 1px,transparent 1px),linear-gradient(90deg,#2dd4bf0b 1px,transparent 1px); background-size:100% 100%,100% 100%,48px 48px,48px 48px; animation:futureDrift 12s ease-in-out infinite alternate; }
+@keyframes futureDrift { from { background-position: 0 0, 0 0, 0 0, 0 0; } to { background-position: 4vw 2vh, -4vw -2vh, 48px 48px, -48px 48px; } }
+    @keyframes holoEnter{from{opacity:0;transform:translateY(28px) scale(.96);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
+.screen-active .festive-card{animation:holoEnter .8s cubic-bezier(.2,.8,.2,1) both;transition:border-color .4s,box-shadow .4s}
+.festive-card:hover{border-color:#5eead4;box-shadow:0 25px 60px #000b,0 0 40px #2dd4bf55}
+@media (prefers-reduced-motion:reduce){body::before,.screen-active .festive-card{animation:none}}
+</style>
 </head>
 <body class="flex items-center justify-center p-4 relative select-none">
 
@@ -856,6 +863,16 @@
     document.querySelector('main').addEventListener('click', e => { if (!e.target.closest('button') || isMuted) return; memeStarted = true; playMeme(); });
     document.getElementById('mute-btn').addEventListener('click', () => { clearTimeout(memeTimer); if (isMuted) memeSounds.forEach(a => a.pause()); else if (memeStarted) playMeme(); });
     window.addEventListener('blur', () => { setTimeout(() => { if (document.activeElement && document.activeElement.tagName === 'IFRAME') { clearTimeout(memeTimer); memeSounds.forEach(a => a.pause()); memeStarted = false; } }, 0); });
+const stickerPics=['damu-sticker.jpg','gopi-sticker.jpg','damu-sticker.jpg','gopi-sticker.jpg'], stickerWords=['AYYOO!','HYPE!','DAMU!','DIPOLI!'];
+memeSounds.forEach((a,i)=>a.addEventListener('playing',()=>{
+  document.getElementById('memeSticker')?.remove();
+  const s=document.createElement('div'); s.id='memeSticker'; s.setAttribute('aria-hidden','true');
+  s.style.cssText='position:fixed;right:4vw;bottom:10vh;z-index:9999;pointer-events:none;text-align:center;filter:drop-shadow(0 0 18px #f0f)';
+  s.innerHTML=`<img src="${stickerPics[i]}" alt="" style="width:min(170px,35vw);border:4px solid white;border-radius:30%"><div style="color:white;font:bold 24px sans-serif;text-shadow:0 0 8px #f0f">${stickerWords[i]}</div>`;
+  document.body.appendChild(s);
+  s.animate([{transform:'scale(0) rotate(-25deg)',opacity:0},{transform:'scale(1.15) rotate(8deg)',opacity:1,offset:.2},{transform:'scale(1) rotate(-4deg)',opacity:1,offset:.8},{transform:'scale(0) rotate(25deg)',opacity:0}],{duration:3800});
+  setTimeout(()=>s.remove(),3800);
+}));
     </script>
 </body>
 </html>
