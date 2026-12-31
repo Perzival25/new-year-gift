@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Official 2027 New Year Malayalam Meme Gift ✨</title>
+    <title>A New Year question ✨</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Noto Sans Malayalam, Fredoka, Playfair Display, & Plus Jakarta Sans -->
@@ -219,7 +219,7 @@
                 നിങ്ങൾക്കായി ഒരു സ്പെഷ്യൽ സർപ്രൈസ്!
             </h1>
             <p class="text-amber-200/90 text-xs sm:text-sm font-semibold mb-3">
-                (A Special Surprise For You)
+                (I have something to ask you...)
             </p>
             <p id="luxury-sender-line" class="text-slate-300 text-xs sm:text-sm mb-6 leading-relaxed">
                 Sent with maximum respect and a full heart by <span class="text-teal-300 font-bold">Your Favorite Friend</span>.
@@ -501,10 +501,10 @@
             const recipientName = config.to ? config.to : 'Best Friend';
 
             luxuryRecipient.textContent = config.to
-                ? `Strictly Confidential • Prepared for ${config.to}`
-                : 'Strictly Confidential • Prepared for You';
+                ? `A New Year question • Prepared for ${config.to}`
+                : 'A New Year question • Prepared for You';
 
-            luxurySenderLine.innerHTML = `Sent with maximum respect and zero budget by <span class="text-teal-300 font-bold">${senderName}</span>.`;
+            luxurySenderLine.innerHTML = `Sent with maximum respect and a full heart by <span class="text-teal-300 font-bold">${senderName}</span>.`;
 
             reportSubtitle.textContent = config.to
                 ? `Official 2026 Malayalam meme audit for ${config.to}:`
@@ -848,6 +848,16 @@
             createSparkles();
             loadConfigFromURL();
         };
+        // Surprise meme reactions on gift buttons
+        const memeSounds = [new Audio('ayyoo.mp3'), new Audio('dhamu.mp3')];
+        memeSounds.forEach(a => { a.preload = 'auto'; a.volume = 0.8; });
+        let memeSoundIndex = 0;
+        document.querySelector('main').addEventListener('click', e => {
+            if (!e.target.closest('button') || isMuted) return;
+            memeSounds.forEach(a => { a.pause(); a.currentTime = 0; });
+            memeSounds[memeSoundIndex++ % memeSounds.length].play().catch(() => {});
+        });
+        document.getElementById('mute-btn').addEventListener('click', () => { if (isMuted) memeSounds.forEach(a => a.pause()); });
     </script>
 </body>
 </html>
