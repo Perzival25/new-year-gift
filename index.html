@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Official 2027 New Year Malayalam Meme Gift ✨</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Malayalam, Fredoka, Playfair Display, & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+Malayalam:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Festive Dark-Purple / Midnight-Blue Theme */
+        body {
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Malayalam', sans-serif;
+            background: radial-gradient(circle at top center, #3b0764 0%, #1e1b4b 38%, #0f172a 72%, #020617 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            overflow-y: auto;
+            color: #f8fafc;
+            touch-action: manipulation;
+        }
+
+        .font-malayalam {
+            font-family: 'Noto Sans Malayalam', 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .font-luxury {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .font-playful {
+            font-family: 'Fredoka', 'Noto Sans Malayalam', sans-serif;
+        }
+
+        /* Luxury Glass Card with Neon Teal/Gold edge */
+        .festive-card {
+            background: rgba(15, 23, 42, 0.80);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1.5px solid rgba(251, 191, 36, 0.38);
+            box-shadow:
+                0 25px 60px -15px rgba(0, 0, 0, 0.72),
+                0 0 40px -10px rgba(236, 72, 153, 0.2) inset,
+                0 0 25px -5px rgba(45, 212, 191, 0.16);
+        }
+
+        /* Gold Shimmer Text */
+        .gold-text {
+            background: linear-gradient(120deg, #fde68a 0%, #f59e0b 40%, #f472b6 75%, #2dd4bf 100%);
+            background-size: 220% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer 4s linear infinite;
+        }
+
+        @keyframes shimmer {
+            to { background-position: 220% center; }
+        }
+
+        /* Glowing Button Pulse */
+        @keyframes goldPulse {
+            0%, 100% {
+                box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.45), 0 10px 25px -5px rgba(245, 158, 11, 0.4);
+                transform: scale(1);
+            }
+            50% {
+                box-shadow: 0 0 0 12px rgba(251, 191, 36, 0), 0 14px 32px -5px rgba(236, 72, 153, 0.55);
+                transform: scale(1.025);
+            }
+        }
+        .btn-gold-pulse {
+            animation: goldPulse 2.2s infinite ease-in-out;
+        }
+
+        /* Floating Twinkling Sparkles Background */
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.2; transform: scale(0.8) translateY(0px); }
+            50% { opacity: 0.95; transform: scale(1.25) translateY(-12px); }
+        }
+        .bg-sparkle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 0;
+            animation: twinkle ease-in-out infinite;
+            user-select: none;
+        }
+
+        /* Floating Toast Pop for Runaway Button */
+        @keyframes popToast {
+            0% { opacity: 0; transform: translate(-50%, 12px) scale(0.75); }
+            20% { opacity: 1; transform: translate(-50%, -18px) scale(1.08); }
+            80% { opacity: 1; transform: translate(-50%, -28px) scale(1); }
+            100% { opacity: 0; transform: translate(-50%, -48px) scale(0.85); }
+        }
+        .dodge-toast {
+            position: fixed;
+            z-index: 60;
+            pointer-events: none;
+            animation: popToast 1.25s forwards ease-out;
+            white-space: nowrap;
+        }
+
+        /* Smooth Screen Switching */
+        .screen {
+            transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .screen-hidden {
+            display: none;
+            opacity: 0;
+            transform: scale(0.94);
+        }
+        .screen-active {
+            display: flex;
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        /* Runaway Cash Button Smooth Escape */
+        #cash-btn {
+            transition: left 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), top 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), transform 0.15s ease;
+        }
+
+        /* Progress Bar Stripes */
+        @keyframes moveStripes {
+            0% { background-position: 0 0; }
+            100% { background-position: 40px 0; }
+        }
+        .striped-bar {
+            background-image: linear-gradient(
+                45deg,
+                rgba(255, 255, 255, 0.22) 25%,
+                transparent 25%,
+                transparent 50%,
+                rgba(255, 255, 255, 0.22) 50%,
+                rgba(255, 255, 255, 0.22) 75%,
+                transparent 75%,
+                transparent
+            );
+            background-size: 40px 40px;
+            animation: moveStripes 1s linear infinite;
+        }
+
+        /* Confetti / Fireworks Canvas */
+        #confetti-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 40;
+        }
+
+        /* Stylized Comic Speech Bubble */
+        .speech-bubble {
+            position: relative;
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+        }
+
+        /* Certificate dashed border */
+        .cert-border {
+            background: linear-gradient(135deg, rgba(254, 243, 199, 0.98) 0%, rgba(255, 251, 235, 0.98) 100%);
+            border: 3px dashed #d97706;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Rubber Stamp Rotation */
+        .pass-stamp {
+            transform: rotate(-14deg);
+            border: 3px solid #e11d48;
+            color: #e11d48;
+            box-shadow: inset 0 0 0 1px rgba(225, 29, 72, 0.4);
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center p-4 relative select-none">
+
+    <!-- Background Sparkles -->
+    <div id="sparkles-bg" class="fixed inset-0 overflow-hidden pointer-events-none z-0"></div>
+
+    <!-- Confetti & Fireworks Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Top Right Controls: Mute Toggle & Discreet Customize Gear -->
+    <div class="fixed top-4 right-4 z-50 flex items-center gap-2">
+        <button id="mute-btn" title="Toggle Sound" onclick="toggleMute()"
+            class="w-10 h-10 rounded-full bg-slate-900/80 hover:bg-slate-800 text-amber-300 shadow-lg backdrop-blur-md border border-teal-400/40 flex items-center justify-center transition-all hover:scale-110 active:scale-95">
+            <span id="mute-icon" class="text-lg">🔊</span>
+        </button>
+        <button id="open-customize-btn" title="Customize Prank Link" onclick="openCustomizeModal()"
+            class="w-10 h-10 rounded-full bg-slate-900/80 hover:bg-slate-800 text-amber-300 shadow-lg backdrop-blur-md border border-teal-400/40 flex items-center justify-center transition-all hover:scale-110 active:scale-95">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+        </button>
+    </div>
+
+    <!-- Main Container Card -->
+    <main class="festive-card relative z-10 w-full max-w-md rounded-3xl p-6 sm:p-8 text-center my-10">
+
+        <!-- ================= SCREEN 1: FAKE LUXURY LANDING ================= -->
+        <section id="screen-luxury" class="screen screen-active flex-col items-center">
+            <!-- Luxury Crown / Seal Badge -->
+            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-amber-300 via-pink-500 to-teal-400 flex items-center justify-center shadow-lg shadow-pink-500/30 mb-4 rotate-3">
+                <span class="text-3xl">🎁</span>
+            </div>
+
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-teal-400/15 border border-teal-400/40 text-teal-300 text-[11px] font-bold tracking-widest uppercase mb-4">
+                <span>• OFFICIAL 2027 NEW YEAR GIFT •</span>
+            </div>
+
+            <p id="luxury-recipient" class="text-pink-200 text-xs sm:text-sm mb-1 font-medium">
+                A little secret • Prepared for You
+            </p>
+            <h1 class="font-malayalam text-xl sm:text-2xl font-extrabold gold-text leading-snug mb-2">
+                നിങ്ങൾക്കായി ഒരു സ്പെഷ്യൽ സർപ്രൈസ്!
+            </h1>
+            <p class="text-amber-200/90 text-xs sm:text-sm font-semibold mb-3">
+                (A Special Surprise For You)
+            </p>
+            <p id="luxury-sender-line" class="text-slate-300 text-xs sm:text-sm mb-6 leading-relaxed">
+                Sent with maximum respect and a full heart by <span class="text-teal-300 font-bold">Your Favorite Friend</span>.
+            </p>
+
+            <!-- Fake Official Metadata Strip -->
+            <div class="w-full grid grid-cols-3 gap-2 bg-slate-950/65 border border-purple-500/30 rounded-2xl p-3 mb-7 text-center">
+                <div>
+                    <p class="text-[10px] uppercase tracking-wider text-slate-400">Vibe Check</p>
+                    <p class="text-xs font-bold text-teal-300">PWOLI ✨</p>
+                </div>
+                <div class="border-x border-purple-500/30">
+                    <p class="text-[10px] uppercase tracking-wider text-slate-400">For</p>
+                    <p class="text-xs font-bold text-amber-300">YOU</p>
+                </div>
+                <div>
+                    <p class="text-[10px] uppercase tracking-wider text-slate-400">Message</p>
+                    <p class="text-xs font-bold text-pink-400">SEALED</p>
+                </div>
+            </div>
+
+            <button onclick="startScan()"
+                class="btn-gold-pulse w-full py-3.5 rounded-full bg-gradient-to-r from-amber-400 via-pink-500 to-teal-400 text-slate-950 font-malayalam font-extrabold text-base sm:text-lg tracking-wide hover:brightness-110 transition-all active:scale-95">
+                ഓപ്പൺ ചെയ്യ് (Open Gift) ✨
+            </button>
+            <p class="text-[10px] text-slate-400 mt-3">A little secret, just for you.</p>
+        </section>
+
+        <!-- ================= SCREEN 2: FAKE DRAMATIC SCAN ================= -->
+        <section id="screen-scan" class="screen screen-hidden flex-col items-center py-4">
+            <div class="relative w-20 h-20 mb-5 flex items-center justify-center">
+                <div class="absolute inset-0 rounded-full border-4 border-teal-400/20"></div>
+                <div class="absolute inset-0 rounded-full border-4 border-t-amber-400 border-r-pink-500 border-b-teal-400 animate-spin"></div>
+                <span class="text-3xl animate-pulse">🔍</span>
+            </div>
+
+            <h2 class="font-playful text-2xl gold-text font-bold mb-1">
+                2026 "Friend Performance" Scan
+            </h2>
+            <p class="text-xs text-teal-300 mb-6 uppercase tracking-widest">
+                Running classic Kerala reel diagnostics...
+            </p>
+
+            <!-- Progress Bar -->
+            <div class="w-full bg-slate-950 rounded-full h-5 p-1 border border-purple-500/40 overflow-hidden mb-3 shadow-inner">
+                <div id="scan-bar" class="h-full rounded-full bg-gradient-to-r from-pink-500 via-amber-400 to-teal-400 striped-bar transition-all duration-300" style="width: 5%"></div>
+            </div>
+
+            <div class="w-full flex justify-between text-xs font-bold mb-5 px-1">
+                <span class="text-amber-300">Scanning memories...</span>
+                <span id="scan-percent" class="text-teal-300">5%</span>
+            </div>
+
+            <!-- Cycling Funny Malayalam Meme Status Box -->
+            <div class="w-full min-h-[76px] flex items-center justify-center bg-slate-950/75 border border-pink-400/35 rounded-2xl px-4 py-3">
+                <p id="scan-status" class="font-malayalam text-sm font-semibold text-amber-100 leading-snug">
+                    Analyzing 2026 'Scene' levels...
+                </p>
+            </div>
+        </section>
+
+        <!-- ================= SCREEN 3: MALAYALAM MEME WRAPPED / FRIEND AWARDS ================= -->
+        <section id="screen-report" class="screen screen-hidden flex-col items-center">
+            <span class="inline-block px-3 py-1 rounded-full bg-pink-500/20 border border-pink-400/40 text-pink-300 text-[11px] font-bold uppercase tracking-wider mb-3">
+                🎉 2026 Wrapped • Friend Awards
+            </span>
+
+            <h2 class="font-playful text-2xl sm:text-3xl font-bold gold-text mb-1">
+                Official Meme Report Card
+            </h2>
+            <p id="report-subtitle" class="text-xs text-teal-200 mb-4">
+                Certified results from our highly scientific committee:
+            </p>
+
+            <!-- Stacked Spotify-Wrapped Style Comedy Award Cards -->
+            <div class="w-full space-y-3 text-left mb-6">
+                <!-- Card 1 -->
+                <div class="bg-gradient-to-r from-purple-900/90 to-slate-900/90 border border-amber-400/40 rounded-2xl p-3.5 flex items-center gap-3.5 shadow-lg">
+                    <div class="w-12 h-12 shrink-0 rounded-xl bg-amber-400/20 border border-amber-400/40 flex items-center justify-center text-2xl">
+                        🛵
+                    </div>
+                    <div>
+                        <p class="text-[11px] font-extrabold text-amber-300 uppercase tracking-wide">
+                            The 'Njan Ippo Varam' Award
+                        </p>
+                        <p class="font-malayalam text-xs text-slate-100 font-medium leading-snug mt-0.5">
+                            "സവാരി ഗിരിഗിരി! Always 'on the way', usually still at home."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-gradient-to-r from-pink-950/90 to-slate-900/90 border border-pink-400/40 rounded-2xl p-3.5 flex items-center gap-3.5 shadow-lg">
+                    <div class="w-12 h-12 shrink-0 rounded-xl bg-pink-400/20 border border-pink-400/40 flex items-center justify-center text-2xl">
+                        🤯
+                    </div>
+                    <div>
+                        <p class="text-[11px] font-extrabold text-pink-300 uppercase tracking-wide">
+                            The Ramanan Energy Award
+                        </p>
+                        <p class="font-malayalam text-xs text-slate-100 font-medium leading-snug mt-0.5">
+                            "കുറ്റം പറയരുതല്ലോ... Overthinking champion of 2026."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-gradient-to-r from-teal-950/90 to-slate-900/90 border border-teal-400/40 rounded-2xl p-3.5 flex items-center gap-3.5 shadow-lg">
+                    <div class="w-12 h-12 shrink-0 rounded-xl bg-teal-400/20 border border-teal-400/40 flex items-center justify-center text-2xl">
+                        🏆
+                    </div>
+                    <div>
+                        <p class="text-[11px] font-extrabold text-teal-300 uppercase tracking-wide">
+                            The 'Nee Poda Mone Dinesha' Trophy
+                        </p>
+                        <p class="font-malayalam text-xs text-slate-100 font-medium leading-snug mt-0.5">
+                            For surviving all the bad jokes and still staying friends.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-gradient-to-r from-indigo-950/90 to-slate-900/90 border border-yellow-300/40 rounded-2xl p-3.5 flex items-center gap-3.5 shadow-lg">
+                    <div class="w-12 h-12 shrink-0 rounded-xl bg-yellow-300/20 border border-yellow-300/40 flex items-center justify-center text-2xl">
+                        ✨
+                    </div>
+                    <div>
+                        <p class="text-[11px] font-extrabold text-yellow-200 uppercase tracking-wide">
+                            2027 Forecast
+                        </p>
+                        <p class="font-malayalam text-xs text-slate-100 font-medium leading-snug mt-0.5">
+                            "കലക്കൻ! Big plot twists, good food, and zero drama ahead."
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <button onclick="showChoiceScreen()"
+                class="btn-gold-pulse w-full py-3.5 rounded-full bg-gradient-to-r from-pink-500 via-amber-400 to-teal-400 text-slate-950 font-malayalam font-extrabold text-sm sm:text-base shadow-lg hover:brightness-110 transition-all active:scale-95">
+                ക്ലെയിം ഗിഫ്റ്റ് (Claim Your ₹1,00,000 Gift) 🎁
+            </button>
+        </section>
+
+        <!-- ================= SCREEN 4: RUNAWAY GIFT / PRANK CHOICE ================= -->
+        <section id="screen-choice" class="screen screen-hidden flex-col items-center py-3">
+            <div class="text-5xl mb-3 animate-bounce">💸</div>
+            <h2 class="font-playful text-2xl sm:text-3xl font-bold gold-text mb-2 leading-tight">
+                Pick Your New Year 2027 Gift!
+            </h2>
+            <p class="font-malayalam text-xs sm:text-sm text-pink-200/90 mb-7">
+                ശ്രദ്ധിച്ച് തിരഞ്ഞെടുക്കൂ! (Choose wisely — only one pick!)
+            </p>
+
+            <!-- Button Arena -->
+            <div class="w-full flex flex-col sm:flex-row items-center justify-center gap-4 min-h-[120px]">
+                <!-- Runaway Prank Button -->
+                <button id="cash-btn"
+                    class="w-full sm:w-auto py-3 px-5 rounded-full bg-slate-800 text-amber-200 border border-amber-400/40 font-bold text-xs sm:text-sm shadow-md hover:bg-slate-700 z-30 whitespace-nowrap">
+                    ₹10,000 Cash + Biriyani 🍗
+                </button>
+
+                <!-- Real Inviting Glowing Button -->
+                <button id="meme-btn" onclick="triggerCelebration()"
+                    class="btn-gold-pulse w-full sm:w-auto py-3.5 px-6 rounded-full bg-gradient-to-r from-teal-400 via-amber-300 to-pink-400 text-slate-950 font-playful font-bold text-sm sm:text-base shadow-xl hover:brightness-110 transition-all duration-200 active:scale-95 z-20">
+                    Unlimited Bad Jokes & Friendship 😂
+                </button>
+            </div>
+        </section>
+
+        <!-- ================= SCREEN 5: GRAND FINALE CELEBRATION CERTIFICATE ================= -->
+        <section id="screen-celebration" class="screen screen-hidden flex-col items-center">
+            <div class="text-4xl mb-2">🥳🎆✨</div>
+            <h2 class="font-playful text-2xl sm:text-3xl font-bold gold-text mb-4">
+                2027 Best Friend Certificate
+            </h2>
+
+            <!-- Official Comedy Certificate -->
+            <div class="cert-border w-full rounded-2xl p-5 text-slate-900 text-center mb-6 relative overflow-hidden">
+                <!-- Funny Rubber Stamp -->
+                <div class="pass-stamp absolute top-3 right-3 px-2.5 py-1 rounded-md text-xs font-black tracking-widest uppercase">
+                    PASS!
+                </div>
+
+                <div class="text-[10px] font-extrabold tracking-widest uppercase text-amber-700 mb-1">
+                    ★ Official Kerala Meme Board ★
+                </div>
+                <h3 class="font-luxury text-xl font-bold text-slate-900 border-b border-amber-400/60 pb-2 mb-3">
+                    <span id="cert-recipient">Best Friend</span>
+                </h3>
+                <div class="bg-amber-200/80 rounded-xl p-3 border border-amber-400/60 mb-3">
+                    <p class="font-malayalam text-base sm:text-lg font-extrabold text-rose-700 leading-snug">
+                        ചങ്ക് ആണ്, ചതിക്കില്ല!
+                    </p>
+                    <p class="text-xs font-bold text-amber-950 mt-0.5">
+                        (Happy New Year 2027!)
+                    </p>
+                </div>
+                <p class="text-xs text-slate-700 font-semibold leading-relaxed mb-3">
+                    Certified 100% Genuine Friend — No refunds, no replacements.
+                </p>
+                <div class="flex justify-between items-center text-[11px] font-bold text-slate-600 pt-2 border-t border-amber-400/50">
+                    <span>From: <span id="cert-sender" class="text-amber-900">Your Favorite Friend</span></span>
+                    <span>Valid: All of 2027</span>
+                </div>
+            </div>
+
+        <iframe width="100%" height="220" src="https://www.youtube.com/embed/xNgOMByHHUQ" title="Malayalam meme dialogue" allowfullscreen></iframe>
+<p><a href="https://youtu.be/xNgOMByHHUQ" target="_blank">Watch the meme on YouTube</a></p>
+            <div class="flex flex-wrap items-center justify-center gap-3 w-full">
+                <button onclick="replayPrank()"
+                    class="px-5 py-2.5 rounded-full bg-gradient-to-r from-amber-400 to-pink-500 text-slate-950 font-playful font-bold text-sm shadow-lg hover:brightness-110 transition-all active:scale-95">
+                    Replay the Prank ↺
+                </button>
+                <button onclick="openCustomizeModal()"
+                    class="px-5 py-2.5 rounded-full bg-slate-800 text-teal-300 border border-teal-400/40 font-playful font-bold text-sm shadow-md hover:bg-slate-700 transition-all active:scale-95">
+                    Share Link 🔗
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= CUSTOMIZE MODAL ================= -->
+    <div id="customize-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+        <div class="bg-slate-900 border border-teal-400/40 rounded-3xl w-full max-w-sm p-6 shadow-2xl relative text-left">
+            <button onclick="closeCustomizeModal()"
+                class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-800 text-amber-300 hover:bg-slate-700 flex items-center justify-center font-bold">
+                ✕
+            </button>
+
+            <h3 class="font-playful text-2xl gold-text font-bold mb-1">Customize Prank Link</h3>
+            <p class="text-xs text-slate-400 mb-4">Personalize names & copy your shareable URL (<code class="text-teal-300">?to=...&amp;from=...</code>)!</p>
+
+            <div class="space-y-3">
+                <div>
+                    <label class="block text-xs font-bold text-teal-300 mb-1">Recipient Name (Friend's Name)</label>
+                    <input id="input-her-name" type="text" placeholder="e.g., Meera"
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm text-white placeholder-slate-500"/>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-teal-300 mb-1">Sender Name (Your Name)</label>
+                    <input id="input-sender-name" type="text" placeholder="e.g., Arjun"
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm text-white placeholder-slate-500"/>
+                </div>
+            </div>
+
+            <button onclick="saveAndCopyLink()"
+                class="mt-5 w-full py-3 rounded-full bg-gradient-to-r from-amber-400 via-pink-500 to-teal-400 text-slate-950 font-playful font-bold text-sm shadow-lg hover:brightness-110 transition-all active:scale-95">
+                Copy Link 📋
+            </button>
+            <p id="copy-feedback" class="text-center text-xs font-bold text-emerald-400 mt-2 h-4"></p>
+        </div>
+    </div>
+
+    <script>
+        // ============================================================
+        // 1. URL PARAMETER CUSTOMIZATION
+        // ============================================================
+        let config = {
+            to: '',
+            from: ''
+        };
+
+        function loadConfigFromURL() {
+            const params = new URLSearchParams(window.location.search);
+            config.to = (params.get('to') || '').trim();
+            config.from = (params.get('from') || '').trim();
+            applyConfigToUI();
+        }
+
+        function applyConfigToUI() {
+            const luxuryRecipient = document.getElementById('luxury-recipient');
+            const luxurySenderLine = document.getElementById('luxury-sender-line');
+            const reportSubtitle = document.getElementById('report-subtitle');
+            const certRecipient = document.getElementById('cert-recipient');
+            const certSender = document.getElementById('cert-sender');
+
+            const senderName = config.from ? config.from : 'Your Favorite Friend';
+            const recipientName = config.to ? config.to : 'Best Friend';
+
+            luxuryRecipient.textContent = config.to
+                ? `Strictly Confidential • Prepared for ${config.to}`
+                : 'Strictly Confidential • Prepared for You';
+
+            luxurySenderLine.innerHTML = `Sent with maximum respect and zero budget by <span class="text-teal-300 font-bold">${senderName}</span>.`;
+
+            reportSubtitle.textContent = config.to
+                ? `Official 2026 Malayalam meme audit for ${config.to}:`
+                : 'Certified results from our highly scientific committee:';
+
+            certRecipient.textContent = recipientName;
+            certSender.textContent = senderName;
+
+            document.getElementById('input-her-name').value = config.to;
+            document.getElementById('input-sender-name').value = config.from;
+        }
+
+        // ============================================================
+        // 2. BACKGROUND TWINKLING SPARKLES
+        // ============================================================
+        function createSparkles() {
+            const container = document.getElementById('sparkles-bg');
+            const icons = ['✨', '⭐', '🌟', '💫', '🎆', '🎊'];
+            for (let i = 0; i < 22; i++) {
+                const el = document.createElement('div');
+                el.className = 'bg-sparkle';
+                el.textContent = icons[Math.floor(Math.random() * icons.length)];
+                el.style.left = Math.random() * 100 + 'vw';
+                el.style.top = Math.random() * 100 + 'vh';
+                el.style.fontSize = (10 + Math.random() * 16) + 'px';
+                el.style.animationDuration = (2.5 + Math.random() * 3.5) + 's';
+                el.style.animationDelay = (-Math.random() * 5) + 's';
+                container.appendChild(el);
+            }
+        }
+
+        // ============================================================
+        // 3. WEB AUDIO API CELEBRATORY CHIME (NO EXTERNAL FILES)
+        // ============================================================
+        let isMuted = false;
+        let audioCtx = null;
+
+        function toggleMute() {
+            isMuted = !isMuted;
+            document.getElementById('mute-icon').textContent = isMuted ? '🔇' : '🔊';
+        }
+
+        function playCelebrationChime() {
+            if (isMuted) return;
+            try {
+                if (!audioCtx) {
+                    const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                    audioCtx = new AudioContextClass();
+                }
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+
+                // Cheerful rising arpeggio notes
+                const notes = [523.25, 659.25, 783.99, 987.77, 1046.50];
+                const now = audioCtx.currentTime;
+
+                notes.forEach((freq, idx) => {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = idx === notes.length - 1 ? 'triangle' : 'sine';
+                    osc.frequency.setValueAtTime(freq, now + idx * 0.11);
+
+                    gain.gain.setValueAtTime(0.001, now + idx * 0.11);
+                    gain.gain.exponentialRampToValueAtTime(0.18, now + idx * 0.11 + 0.03);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.11 + 0.45);
+
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(now + idx * 0.11);
+                    osc.stop(now + idx * 0.11 + 0.5);
+                });
+            } catch (e) {
+                // Gracefully ignore audio errors on restricted browsers
+            }
+        }
+
+        // ============================================================
+        // 4. SCREEN NAVIGATION
+        // ============================================================
+        const screens = {
+            luxury: document.getElementById('screen-luxury'),
+            scan: document.getElementById('screen-scan'),
+            report: document.getElementById('screen-report'),
+            choice: document.getElementById('screen-choice'),
+            celebration: document.getElementById('screen-celebration')
+        };
+
+        function showScreen(name) {
+            Object.values(screens).forEach(s => {
+                s.classList.remove('screen-active');
+                s.classList.add('screen-hidden');
+            });
+            screens[name].classList.remove('screen-hidden');
+            screens[name].classList.add('screen-active');
+        }
+
+        // ============================================================
+        // 5. FAKE DRAMATIC SCAN LOGIC (MALAYALAM MEMES)
+        // ============================================================
+        const scanMessages = [
+            "Analyzing 2026 'Scene' levels...",
+            "Checking how many times you said 'Njan ippo varam' (ഞാൻ ഇപ്പോ വരാം)...",
+            "Scanning Dashamoolam Damu energy...",
+            "Counting unread reels sent at 2 AM...",
+            "Calculating 2027 luck factor: Oru rekshayum illa!"
+        ];
+
+        let scanInterval = null;
+
+        function startScan() {
+            showScreen('scan');
+            let progress = 0;
+            let msgIdx = 0;
+            const bar = document.getElementById('scan-bar');
+            const percentEl = document.getElementById('scan-percent');
+            const statusEl = document.getElementById('scan-status');
+
+            bar.style.width = '5%';
+            percentEl.textContent = '5%';
+            statusEl.textContent = scanMessages[0];
+
+            if (scanInterval) clearInterval(scanInterval);
+
+            scanInterval = setInterval(() => {
+                progress += 20;
+                if (progress > 100) progress = 100;
+
+                bar.style.width = progress + '%';
+                percentEl.textContent = progress + '%';
+
+                if (msgIdx < scanMessages.length) {
+                    statusEl.textContent = scanMessages[msgIdx];
+                    msgIdx++;
+                }
+
+                if (progress >= 100) {
+                    clearInterval(scanInterval);
+                    setTimeout(() => {
+                        showScreen('report');
+                    }, 800);
+                }
+            }, 950);
+        }
+
+        function showChoiceScreen() {
+            resetCashButton();
+            showScreen('choice');
+        }
+
+        // ============================================================
+        // 6. RUNAWAY CASH + BIRIYANI BUTTON (MALAYALAM TOASTS)
+        // ============================================================
+        const cashBtn = document.getElementById('cash-btn');
+
+        const dodgeQuotes = [
+            "അത്രക്കങ്ങ് വേണ്ട! (Not so fast!)",
+            "ദയവ് ചെയ്ത് കളിക്കല്ലേ! (Please don't play!)",
+            "പൈസ ഇല്ല ബ്രോ! (No money bro!)",
+            "കണ്ടില്ലേ കണ്ടില്ലേ!"
+        ];
+        let quoteIdx = 0;
+
+        function showDodgeToast(x, y, text) {
+            const toast = document.createElement('div');
+            toast.className = 'dodge-toast font-malayalam px-3.5 py-1.5 rounded-full bg-gradient-to-r from-pink-500 to-amber-500 text-slate-950 font-extrabold text-xs shadow-xl border border-white/40';
+            toast.textContent = text;
+            // Clamp X so toast stays comfortably on mobile screen
+            const clampedX = Math.max(90, Math.min(window.innerWidth - 90, x));
+            toast.style.left = clampedX + 'px';
+            toast.style.top = Math.max(50, y) + 'px';
+            document.body.appendChild(toast);
+            setTimeout(() => toast.remove(), 1250);
+        }
+
+        function dodgeCashButton(e) {
+            if (e) e.preventDefault();
+
+            const rect = cashBtn.getBoundingClientRect();
+            const toastText = dodgeQuotes[quoteIdx % dodgeQuotes.length];
+            quoteIdx++;
+            showDodgeToast(rect.left + rect.width / 2, rect.top, toastText);
+
+            if (cashBtn.style.position !== 'fixed') {
+                cashBtn.style.position = 'fixed';
+            }
+
+            const btnW = cashBtn.offsetWidth || 180;
+            const btnH = cashBtn.offsetHeight || 44;
+            const pad = 20;
+
+            const maxX = Math.max(pad, window.innerWidth - btnW - pad);
+            const maxY = Math.max(pad, window.innerHeight - btnH - pad);
+
+            const nextX = pad + Math.random() * (maxX - pad);
+            const nextY = pad + Math.random() * (maxY - pad);
+
+            cashBtn.style.left = `${nextX}px`;
+            cashBtn.style.top = `${nextY}px`;
+        }
+
+        function resetCashButton() {
+            cashBtn.style.position = '';
+            cashBtn.style.left = '';
+            cashBtn.style.top = '';
+            quoteIdx = 0;
+        }
+
+        cashBtn.addEventListener('mouseenter', dodgeCashButton);
+        cashBtn.addEventListener('touchstart', dodgeCashButton, { passive: false });
+        cashBtn.addEventListener('click', dodgeCashButton);
+
+        // ============================================================
+        // 7. CELEBRATION & CONFETTI CANNON CANVAS
+        // ============================================================
+        const canvas = document.getElementById('confetti-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let confettiReq = null;
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        function startConfetti() {
+            particles = [];
+            const colors = ['#fbbf24', '#f43f5e', '#2dd4bf', '#a855f7', '#ec4899', '#fde047', '#ffffff'];
+            for (let i = 0; i < 150; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * -canvas.height * 0.5 - 20,
+                    w: 6 + Math.random() * 8,
+                    h: 4 + Math.random() * 6,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    vy: 2.5 + Math.random() * 4.5,
+                    vx: (Math.random() - 0.5) * 4,
+                    angle: Math.random() * Math.PI * 2,
+                    spin: (Math.random() - 0.5) * 0.16
+                });
+            }
+            if (confettiReq) cancelAnimationFrame(confettiReq);
+            animateConfetti();
+        }
+
+        function animateConfetti() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.y += p.vy;
+                p.x += p.vx;
+                p.angle += p.spin;
+                if (p.y > canvas.height + 20) {
+                    p.y = -20;
+                    p.x = Math.random() * canvas.width;
+                }
+                ctx.save();
+                ctx.translate(p.x, p.y);
+                ctx.rotate(p.angle);
+                ctx.fillStyle = p.color;
+                ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+                ctx.restore();
+            });
+            confettiReq = requestAnimationFrame(animateConfetti);
+        }
+
+        function stopConfetti() {
+            if (confettiReq) {
+                cancelAnimationFrame(confettiReq);
+                confettiReq = null;
+            }
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+
+        function triggerCelebration() {
+            resetCashButton();
+            showScreen('celebration');
+            playCelebrationChime();
+            startConfetti();
+        }
+
+        function replayPrank() {
+            stopConfetti();
+            resetCashButton();
+            showScreen('luxury');
+        }
+
+        // ============================================================
+        // 8. CUSTOMIZATION MODAL
+        // ============================================================
+        const modal = document.getElementById('customize-modal');
+        const copyFeedback = document.getElementById('copy-feedback');
+
+        function openCustomizeModal() {
+            copyFeedback.textContent = '';
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeCustomizeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function saveAndCopyLink() {
+            config.to = document.getElementById('input-her-name').value.trim();
+            config.from = document.getElementById('input-sender-name').value.trim();
+            applyConfigToUI();
+
+            const url = new URL(window.location.href.split('?')[0]);
+            if (config.to) url.searchParams.set('to', config.to);
+            if (config.from) url.searchParams.set('from', config.from);
+
+            const shareLink = url.toString();
+
+            try {
+                window.history.replaceState({}, '', shareLink);
+            } catch (e) {}
+
+            // Copy using execCommand for iframe compatibility
+            const temp = document.createElement('input');
+            temp.value = shareLink;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+
+            copyFeedback.textContent = 'Link copied! Send it to her 🎉';
+            setTimeout(() => { copyFeedback.textContent = ''; }, 3000);
+        }
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeCustomizeModal();
+        });
+
+        // ============================================================
+        // INIT
+        // ============================================================
+        window.onload = function () {
+            createSparkles();
+            loadConfigFromURL();
+        };
+    </script>
+</body>
+</html>
